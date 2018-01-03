@@ -1,5 +1,3 @@
-# Ikea Trådfri commands
-
 ## Change bulb state:
 Command: `0092`
 Message: `'02' + short_address + '0101' + state`
