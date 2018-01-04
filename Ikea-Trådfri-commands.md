@@ -17,7 +17,7 @@ Parameters:
   - On: `01` (Turns bulb on if its off)
   - Might be possible to change brightness while bulb is off
 - level:
-  - Brightness level between `00` - `FF` / 0 - 256
+  - Brightness level between `01` - `FE` / 1 - 255
   - Level `00` turns bulb Off
 - time:
   - How long transition takes. `0000` - `FFFF` / 0 - 65535
@@ -36,19 +36,19 @@ Parameters:
 ## Examples:
 short_address = 6E8E
 
-	OFF:    zigate.send_data('0092', '026E8E010100')
-	ON:     zigate.send_data('0092', '026E8E010101')
-	Toggle: zigate.send_data('0092', '026E8E010102')
+	OFF:    z.send_data('0092', '026E8E010100')
+	ON:     z.send_data('0092', '026E8E010101')
+	Toggle: z.send_data('0092', '026E8E010102')
 	
-	Brightness to min instant: zigate.send_data('0081', '026E8E010101010000')
-	Brightness to min fade:    zigate.send_data('0081', '026E8E010101010010')
-	Brightness to max instant: zigate.send_data('0081', '026E8E010101FF0000')
-	Brightness to max fade:    zigate.send_data('0081', '026E8E010101FF0010')
-	Brightness to 50% instant: zigate.send_data('0081', '026E8E010101800000')
-	Brightness to 50% fade:    zigate.send_data('0081', '026E8E010101800010')
+	Brightness to min instant: z.send_data('0081', '026E8E010101010000')
+	Brightness to min fade:    z.send_data('0081', '026E8E010101010010')
+	Brightness to max instant: z.send_data('0081', '026E8E010101FE0000')
+	Brightness to max fade:    z.send_data('0081', '026E8E010101FE0010')
+	Brightness to 50% instant: z.send_data('0081', '026E8E010101800000')
+	Brightness to 50% fade:    z.send_data('0081', '026E8E010101800010')
 
-	Color to cold white: zigate.send_data('00C0', '026E8E010101000000')
-	Color to warm white: zigate.send_data('00C0', '026E8E010102000000')
-	Color to middle:     zigate.send_data('00C0', '026E8E010101800000')
+	Color to cold white: z.send_data('00C0', '026E8E010101000000')
+	Color to warm white: z.send_data('00C0', '026E8E010102000000')
+	Color to middle:     z.send_data('00C0', '026E8E010101800000')
   
   
